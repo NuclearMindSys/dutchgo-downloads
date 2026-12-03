@@ -1,0 +1,28 @@
+[
+  {
+    "id": "patch_v1_2_41",
+    "version": "v1.2.41",
+    "titleAr": "صوتيات استوديو القراءة (v1.2.41)",
+    "titleEn": "Reading Studio Audio Pack (v1.2.41)",
+    "descAr": "تسجيلات صوتية هولندية لجميع نصوص استوديو القراءة: جمل الفقرات، عبارات الدليل في الاختبار، والكلمات المفتاحية قبل القراءة",
+    "descEn": "Dutch audio for all Reading Studio passages: paragraph sentences, quiz evidence quotes, and pre-reading keywords",
+    "estimatedSizeBytes": 8888192,
+    "newFilesCount": 288,
+    "downloadUrl": "https://github.com/NuclearMindSys/dutchgo-downloads/releases/download/v1.2.41-audio/audio_patch_v1.2.41.zip",
+    "targetPackId": "pack_phrases_dialogues",
+    "releaseDate": "2026-12-03T02:20:48.030744Z"
+  },
+  {
+    "id": "patch_v1_2_0",
+    "version": "v1.2.0",
+    "titleAr": "حزمة صوتيات سيناريوهات امتحان الاندماج A2 (v1.2.0)",
+    "titleEn": "Inburgering A2 Exam Scenarios Audio Patch (v1.2.0)",
+    "descAr": "تسجيلات صوتية لكافة سيناريوهات الاستماع، الحوارات، والمصطلحات الرسمية",
+    "descEn": "Audio recordings for all DUO exam scenarios, listening passages, and glossary",
+    "estimatedSizeBytes": 10591084,
+    "newFilesCount": 276,
+    "downloadUrl": "https://github.com/NuclearMindSys/dutchgo-downloads/releases/download/v1.2.0-audio/audio_patch_v1.2.0.zip",
+    "targetPackId": "pack_phrases_dialogues",
+    "releaseDate": "2026-11-07T11:31:05Z"
+  }
+]
